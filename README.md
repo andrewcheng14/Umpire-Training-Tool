@@ -1,3 +1,8 @@
 # Umpire-Training-Tool
 
-Demo.mov shows full end-to-end Umpire Training Tool application. The web app takes a file input, processes the video, and shows two frames, one frame where the baseball is in the strike zone (bottom) and the other taken from a later part of the same video where it has gone past the strike zone (top)
+Video Demo:
+https://github.com/user-attachments/assets/a745a471-2624-4d1b-881a-73245acb0fc5
+
+Demo of the Umpire Training Tool web application. In this demo, the app takes a single pitching video as input, processes it, and displays two processed frames from the video input:
+• Bottom frame – the moment the ball is in the strike zone.
+• Top frame – a later moment when the ball has passed the strike zone.
